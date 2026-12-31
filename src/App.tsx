@@ -1,6 +1,7 @@
 import './App.css'
 import TodoList from "./TodoList";
 import LikeCounter from "./LikeCounter"
+import GroceryList from './GroceryList';
 
 function App() {
 
@@ -8,6 +9,7 @@ function App() {
     <>
     <TodoList/>
     <LikeCounter/>
+    <GroceryList/>
 
     </>
   )
