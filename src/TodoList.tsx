@@ -18,6 +18,12 @@ const TodoList = () => {
         setTodos([...todos,newTodo])
         setText('')
 }
+
+const DeleteTodo = (id: Number)=>{
+
+    setTodos(todos.filter((todo)=> todo.id !== id));
+
+};
   
     return (
     <div>
@@ -29,9 +35,18 @@ const TodoList = () => {
 
           <ul>
             {todos.map((todo)=>(
-                <li key={todo.id}> {todo.text}</li>
+                <li key={todo.id}> {todo.text}
+                 <button
+            className="btn btn-danger btn-sm ms-3"
+            onClick={() => DeleteTodo(todo.id)}
+          >
+            Delete
+          </button>
+                </li>
+        
             ))}
           </ul>
+          
     </div>
   )
 }
